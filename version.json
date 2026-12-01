@@ -1,10 +1,10 @@
 {
-  "version": "21.1.0",
-  "notes": "AL EKHLAS 21.1.0 update",
-  "rawUrl": "https://raw.githubusercontent.com/mmaz19922015-maker/-/main/app.html",
-  "sha256": "4fa0da3e4682fa238be7f2634c0e3b7758768370d65789693c8634d6d37c5a46",
-  "sig": "5JwEebpX8da6LBZJcvlh3+esCi48Z3eqhC05etY35130AVHRzcCOtFpVhLqpWjrBKzsvtN9RgVUdVyv4wHvhtA==",
-  "installerUrl": "https://github.com/mmaz19922015-maker/-/releases/download/v21.1.0/AL-EKHLAS-Setup-21.1.0.exe",
-  "installerSha256": "1a20cf91dbe5ff8d2450eb7fa48a3397f6a9c7e5129d74b520a9702b8151431c",
-  "installerSig": "6IvEPz3vwyXPla5+aZ1ikvnlyc4L+oDjDdYxnZklj2Tl419crBdBQrax34I+MqrZQmoctpJmUQxXiXcSIell4A=="
+    "version":  "21.1.0",
+    "notes":  "AL EKHLAS 21.1.0 update",
+    "rawUrl":  "https://raw.githubusercontent.com/mmaz19922015-maker/-/abf5a2ce871e371780818ae8cb69e424e1d7d1ec/app.html",
+    "sha256":  "4fa0da3e4682fa238be7f2634c0e3b7758768370d65789693c8634d6d37c5a46",
+    "sig":  "5JwEebpX8da6LBZJcvlh3+esCi48Z3eqhC05etY35130AVHRzcCOtFpVhLqpWjrBKzsvtN9RgVUdVyv4wHvhtA==",
+    "installerUrl":  "https://github.com/mmaz19922015-maker/-/releases/download/v21.1.0/AL-EKHLAS-Setup-21.1.0.exe",
+    "installerSha256":  "1a20cf91dbe5ff8d2450eb7fa48a3397f6a9c7e5129d74b520a9702b8151431c",
+    "installerSig":  "6IvEPz3vwyXPla5+aZ1ikvnlyc4L+oDjDdYxnZklj2Tl419crBdBQrax34I+MqrZQmoctpJmUQxXiXcSIell4A=="
 }
